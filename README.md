@@ -9,7 +9,8 @@ I build intelligent systems, enterprise software, and AI-powered products — fr
 
 ## Measured results
 
-- **LEMYS OS:** In a warmed PC benchmark, the first knowledge-base query reached estimated audio onset in **7.7 s**, down from **15.5–16.9 s**. Timing began at text input.
+- **LEMYS OS, Unitree G1:** For two ordinary dialogue prompts, time from text submission to the first meaningful audio fell from **9.79 to 6.64 s** and from **5.68 to 4.21 s**. The models ran on the robot and the test harness simulated playback.
+- **LEMYS OS, PC:** In a separate warmed benchmark, estimated audio onset for the first knowledge-base query improved from **15.5–16.9 to 7.7 s**.
 - **SingleSpace:** Verified simultaneous editing by **10 participants per file** in each editor. In a separate chat test, 20 accounts generated **380 expected deliveries**, all received without duplicates.
 
 [Engineering portfolio](https://github.com/mol0doy333/engineering-portfolio) · [Benchmark methods](https://github.com/mol0doy333/engineering-portfolio/blob/main/benchmarks/README.md)
